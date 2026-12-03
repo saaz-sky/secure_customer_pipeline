@@ -1,0 +1,6 @@
+{
+  "status": "Success",
+  "total_ingested": 4,
+  "high_value_count": 2,
+  "output_file": "high_value_customers.csv"
+}

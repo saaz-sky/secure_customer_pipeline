@@ -1,0 +1,3 @@
+Pipeline log will be appended when main.py runs.\n2026-11-24 16:10:57,083 WARNING: Rejected row 4: CID must look like C101.
+2026-11-24 16:10:57,086 INFO: Pipeline completed. Valid records: 2
+2026-11-24 16:10:57,087 INFO: SHA-256: f8f26a5adc8af061fa1c8fb347fc174029f84570e27ebf476963daa3d26a6287

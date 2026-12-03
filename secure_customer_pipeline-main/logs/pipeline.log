@@ -1,0 +1,106 @@
+2026-11-24 21:51:33,587 ERROR: Pipeline failed
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 13, in read_data
+    with path.open("r", encoding="utf-8", newline="") as file:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\iu713\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\main.py", line 34, in run_pipeline
+    records = read_data(INPUT_FILE)
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 34, in read_data
+    raise DataPipelineError(
+        f"Could not read input file: {error}"
+    ) from error
+pipeline_core.validation.DataPipelineError: Could not read input file: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+2026-11-24 21:53:15,037 ERROR: Pipeline failed
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 13, in read_data
+    with path.open("r", encoding="utf-8", newline="") as file:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\iu713\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\main.py", line 34, in run_pipeline
+    records = read_data(INPUT_FILE)
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 34, in read_data
+    raise DataPipelineError(
+        f"Could not read input file: {error}"
+    ) from error
+pipeline_core.validation.DataPipelineError: Could not read input file: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+2026-11-24 21:54:57,673 ERROR: Pipeline failed
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 13, in read_data
+    with path.open("r", encoding="utf-8", newline="") as file:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\iu713\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\main.py", line 34, in run_pipeline
+    records = read_data(INPUT_FILE)
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 34, in read_data
+    raise DataPipelineError(
+        f"Could not read input file: {error}"
+    ) from error
+pipeline_core.validation.DataPipelineError: Could not read input file: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+2026-11-24 21:55:52,159 ERROR: Pipeline failed
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 13, in read_data
+    with path.open("r", encoding="utf-8", newline="") as file:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\iu713\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\main.py", line 34, in run_pipeline
+    records = read_data(INPUT_FILE)
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 34, in read_data
+    raise DataPipelineError(
+        f"Could not read input file: {error}"
+    ) from error
+pipeline_core.validation.DataPipelineError: Could not read input file: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+2026-11-24 21:56:21,544 ERROR: Pipeline failed
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 13, in read_data
+    with path.open("r", encoding="utf-8", newline="") as file:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\iu713\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\secure_customer_pipeline\main.py", line 34, in run_pipeline
+    records = read_data(INPUT_FILE)
+  File "D:\secure_customer_pipeline\pipeline_core\ingest.py", line 34, in read_data
+    raise DataPipelineError(
+        f"Could not read input file: {error}"
+    ) from error
+pipeline_core.validation.DataPipelineError: Could not read input file: [Errno 2] No such file or directory: 'D:\\secure_customer_pipeline\\input\\customers.csv'
+2026-11-24 21:58:14,991 WARNING: Rejected row 4: CID must look like C101.
+2026-11-24 21:58:15,031 INFO: Pipeline completed. Valid records: 2
+2026-11-24 21:58:15,031 INFO: SHA-256: f8f26a5adc8af061fa1c8fb347fc174029f84570e27ebf476963daa3d26a6287
+2026-11-24 22:02:41,857 WARNING: Rejected row 4: CID must look like C101.
+2026-11-24 22:02:41,868 INFO: Pipeline completed. Valid records: 2
+2026-11-24 22:02:41,869 INFO: SHA-256: f8f26a5adc8af061fa1c8fb347fc174029f84570e27ebf476963daa3d26a6287

@@ -1,0 +1,4 @@
+cid,email,pin,spend
+C101,user@example.com,201310,250.50
+C102,student@example.org,110045,100
+101,wrongemail,20A310,-150
